@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import "./globals.css";
+import "../globals.css";
 import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
 import { AuthInitializer } from "@/components/providers/AuthInitializer";
@@ -26,7 +26,7 @@ export const metadata: Metadata = {
   },
 };
 
-export default function RootLayout({ children }: LayoutProps<"/">) {
+export default function MainLayout({ children }: LayoutProps<"/">) {
   return (
     <html lang="zh-TW" className="h-full">
       <head>
